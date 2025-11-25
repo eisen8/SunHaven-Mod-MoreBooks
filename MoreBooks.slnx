@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MoreBooks/MoreBooks.csproj">
+    <BuildType Solution="Debug|*" Project="Debug_X2" />
+  </Project>
+</Solution>
